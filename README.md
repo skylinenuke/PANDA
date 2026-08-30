@@ -1,4 +1,4 @@
-# ZEBU — Discord Music & Utility Bot
+# PANDA — Discord Music & Utility Bot
 
 > **Originally developed by [](https://discord.com/users/1519443744011714632)**
 
