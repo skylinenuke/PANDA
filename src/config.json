@@ -1,46 +1,45 @@
 {
-"token": "",
-"prefix": ".",
-"ownerID": [
-"1284490282078834822"
-],
-"SpotifyID": "85aab1d51a174aad9eed6d7989f530e6",
-"SpotifySecret": "b2ad05aa725e434c88776a1be8eab6c",
-"LastFmKey": "892ec4bdf3b1ea3aa74353988aaa4ee1",
-"LastFmSecret": "ac670032b9e8f4f96734e8f413b9488c",
-"color": "#00D4FF",
-"logs": "",
-"node_source": "spsearch",
-"links": {
-"support": "https://discord.gg/skyl1ne",
-"invite": "https://discord.gg/skyl1ne",
-"guild": "https://discord.gg/skyl1ne"
-},
-"Webhooks": {
-"black": "",
-"player_create": "",
-"player_delete": "",
-"guild_join": "",
-"guild_leave": "",
-"cmdrun": ""
-},
-"nodes": [
-{
-"name": "Groove",
-"url": "lavalinkv4.serenetia.com:443",
-"auth": "https://seretia.link/discord",
-"secure": true
-}
- ],
-"node_options": {
-"moveOnDisconnect": true,
-"resume": true,
-"resumeTimeout": 60,
-"resumeByLibrary": true,
-"reconnectTries": 15,
-"reconnectInterval": 10,
-"restTimeout": 60000,
-"voiceConnectionTimeout": 30000,
-"userAgent": "Groove"
-}
+  "token": "MTU0MzUwMjY4NDI1NzEyNDQ0Mg.GWDI72.KQ3lrng6zX6aotwK45AlmsXWij7bhVsDBWP3HM",
+  "prefix": "+",
+  "ownerID": [
+    "1543502684257124442"
+  ],
+  "SpotifyID": "2a2f9c6d65694d3fa52efe4411267424",
+  "SpotifySecret": "114e71221a9240e3869f2a9134415a6d",
+  "LastFmKey": "892ec4bdf3b1ea3aa74353988aaa4ee1",
+  "LastFmSecret": "bc670032b9e8f4f96734ebf413b9488c",
+  "color": "#A0D4FF",
+  "logs": "",
+  "node_source": "spsearch",
+  "links": {
+    "support": "https://discord.gg/skyline",
+    "invite": "https://discord.gg/skyline",
+    "guild": "https://discord.gg/skyline"
+  },
+  "Webhooks": {
+    "black": "",
+    "player_create": "",
+    "player_delete": "",
+    "guild_join": "",
+    "guild_leave": "",
+    "cmdrun": ""
+  },
+  "nodes": [
+    {
+      "name": "Groove",
+      "url": "lavalinkv4.serenetia.com:443",
+      "auth": "https://seretia.link/discord",
+      "secure": true
+    }
+  ],
+  "node_options": {
+    "moveOnDisconnect": true,
+    "resume": true,
+    "resumeTimeout": 60,
+    "reconnectTries": 15,
+    "reconnectInterval": 10,
+    "restTimeout": 60000,
+    "voiceConnectionTimeout": 30000,
+    "userAgent": "Groove"
+  }
 }
